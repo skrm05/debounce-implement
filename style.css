@@ -1,0 +1,52 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.container {
+  border: 5px solid red;
+  width: 100vw;
+}
+.search-container {
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0px;
+}
+.search-container input {
+  width: 25%;
+  padding: 8px 18px;
+  border: none;
+  background-color: rgb(197, 196, 196);
+  border-radius: 8px;
+  text-align: center;
+  font-size: 16px;
+}
+#card-container {
+  border: 2px solid yellow;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.card {
+  /* border: 2px solid blue; */
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px gray;
+  width: 300px;
+}
+
+.card-body-price-rating {
+  display: flex;
+  justify-content: space-between;
+}
+.card-body-price {
+  color: green;
+}
+.card-body-rating {
+  color: rgb(240, 131, 7);
+}
